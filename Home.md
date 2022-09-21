@@ -1,3 +1,3 @@
-# 술담아
+# 술담아 WIKI
 
-### [Use-Case](https://github.com/f-lab-edu/sool-dam-a/wiki/Use-Case)
+### [Use Case](https://github.com/f-lab-edu/sool-dam-a/wiki/Use-Case)
